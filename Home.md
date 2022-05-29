@@ -101,7 +101,7 @@ Running the `Meta_St_img_unsupervised` script will generate some files/folders a
 4. **expr_obj.RDS** : Expression data in Seurat format.
 5. **ST_meta_imgunsup_plot.png** ： Visualized results of clustering.
 
-![image1](https://github.com/ShanYiran/TIST/tree/main/data/TIST_img1.png)
+![TIST_img1](https://user-images.githubusercontent.com/20694388/170869579-70a4acd0-6c79-48e4-a449-28b669038cf0.png)
 
 We then integrate all spots within one cluster, and obtain a meta expression matrix in Meta_expr_matrix.
 
@@ -150,5 +150,6 @@ Running the `SpaceDiffGene` script will generate some files as below:
 1. **TIST_markers.csv** : Spatially differentially expressed genes identified by TIST in .csv format.
 2. **TIST_markers.RDS** : Spatially differentially expressed genes identified by TIST in .RDS format.
 
-![image2](https://github.com/ShanYiran/TIST/tree/main/data/TIST_img2.png)
+![TIST_img2](https://user-images.githubusercontent.com/20694388/170869572-afbdf38d-01cf-4789-9a7d-ed520c994ab4.png)
+
 
