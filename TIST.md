@@ -1,39 +1,6 @@
 ---
 title: "TIST"
 subtitle: "- Transcriptome and Histopathological Image Integrative Analysis for Spatial Transcriptomics "
-author: 
-- name: "Yiran Shan"
-  affiliation: &1 MOE Key Laboratory of Bioinformatics, BNRIST Bioinformatics Division, Department of Automation, Tsinghua University, Beijing 100084, China
-- name: "Qian Zhang"
-  affiliation: *1
-- name: "Wenbo Guo"
-  affiliation: *1
-- name: "Yanhong Wu"
-  affiliation: *1
-- name: "Hongyi Xin"
-  affiliation: &2 UM-SJTU Joint Institute, Shanghai Jiao Tong University, Shanghai, 200240, China &3Department of Automation, Shanghai Jiao Tong University, Shanghai 200240, China 
-- name: "Qiuyu Lian"
-  affiliation: &2 UM-SJTU Joint Institute, Shanghai Jiao Tong University, Shanghai, 200240, China &3Department of Automation, Shanghai Jiao Tong University, Shanghai 200240, China 
-- name: "Jin Gu"
-  affiliation: *1
-output: rmarkdown::html_vignette
-vignette: >
-  %\VignetteIndexEntry{my-vignette}
-  %\VignetteEngine{knitr::rmarkdown}
-  %\VignetteEncoding{UTF-8}
----
-
-```{r, include = FALSE}
-knitr::opts_chunk$set(
-  collapse = TRUE,
-  comment = "#>"
-)
-```
-
-```{r setup}
-library(TIST)
-```
-
 
 <!-- ```{r setup} -->
 <!-- library(TIST) -->
