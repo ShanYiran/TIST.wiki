@@ -1,6 +1,4 @@
----
-title: "TIST"
-subtitle: "- Transcriptome and Histopathological Image Integrative Analysis for Spatial Transcriptomics "
+"TIST : Transcriptome and Histopathological Image Integrative Analysis for Spatial Transcriptomics "
 
 <!-- ```{r setup} -->
 <!-- library(TIST) -->
