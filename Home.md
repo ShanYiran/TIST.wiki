@@ -1,4 +1,4 @@
-### "TIST- Transcriptome and Histopathological Image Integrative Analysis for Spatial Transcriptomics "
+# TIST- Transcriptome and Histopathological Image Integrative Analysis for Spatial Transcriptomics 
 
 
 
