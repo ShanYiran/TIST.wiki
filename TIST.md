@@ -5,19 +5,6 @@
 <!-- ``` -->
 
 
-```{r style, echo = FALSE, results = 'asis'}
-  BiocStyle::markdown()
-```
-
-```{r, include = FALSE}
-knitr::opts_chunk$set(
-  collapse = TRUE,
-  comment = "#>"
-)
-```
-
-
-
 # Introduction
 
 Sequencing-based spatial transcriptomics (ST) is an emerging technique to study in situ gene expression patterns at whole-genome scale.  However, this technique still has several limitations, especially high data dropouts and local molecular diffusion effects. 
