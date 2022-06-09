@@ -66,6 +66,13 @@ For other droplet-based platforms, the data folder should be prepared likewise.
 Here, we provide an [example data](V1_Adult_Mouse_Brain) of 
 Mouse brain from 10X Genomics. Users can download it and run following scripts 
 to understand the workflow of `TIST`.
+when there is no mask file, we need to call a function to generate this mask file by:
+generate_mask(imagefile,
+              savePath,
+              sacle_score,
+              spaceFile,
+              spot_r_max = 20)
+
 
 ```{r eval=FALSE}
 library(TIST)
