@@ -148,7 +148,7 @@ SpaceDiffGene(SC_obj = SC_obj,
                 MC_obj_file = MC_obj_file,
                 Mc_manifest = Mc_manifest,
                 methods= "walktrap",
-                SPARK_file = "NULL",
+                SPARK_file = NULL,
                 netfile = netfile)
 
 }
