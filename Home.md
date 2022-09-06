@@ -161,4 +161,7 @@ Running the `SpaceDiffGene` script will generate some files as below:
 
 ![TIST_img2](https://user-images.githubusercontent.com/20694388/170869572-afbdf38d-01cf-4789-9a7d-ed520c994ab4.png)
 
+# Dataset
 
+1. The 12 10X Genomics datasets were downloaded from 10X genomics support [https://www.10xgenomics.com/resources/datasets](https://www.10xgenomics.com/resources/datasets); 
+2. The human liver datasets were downloaded from GSA under accession number [HRA000437](https://ngdc.cncb.ac.cn/gsa-human/browse/HRA000437).
