@@ -151,7 +151,6 @@ SpaceDiffGene(SC_obj = SC_obj,
                 SPARK_file = NULL,
                 netfile = netfile)
 
-}
 
 ```
 Running the `SpaceDiffGene` script will generate some files as below:
